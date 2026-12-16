@@ -1,0 +1,5 @@
+PASADA TRICYCLE - GitHub Repository
+
+Repository URL: https://github.com/YOUR-USERNAME/Pasada-Tricycle
+
+Replace YOUR-USERNAME with your GitHub username after creating the repository.
